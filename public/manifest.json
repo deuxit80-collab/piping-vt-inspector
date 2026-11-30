@@ -1,0 +1,18 @@
+{
+  "name": "배관 용접 VT 판독기",
+  "short_name": "배관VT",
+  "description": "산업용 배관 용접부 AI 육안검사(VT) 정밀 판독 및 회사 표준 NCR 보고서 생성기",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e40af",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

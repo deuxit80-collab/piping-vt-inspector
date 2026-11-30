@@ -1,0 +1,1 @@
+{"name":"배관 용접 육안검사(VT) 기본 판독기","description":"배관 용접부 사진을 첨부하여 Gemini 비전으로 육안검사(VT) 판독 결과를 출력하는 1단계 기본 판독기","requestFramePermissions":[],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}
